@@ -22,13 +22,15 @@
   <img src="https://img.shields.io/badge/License-MIT-111827?style=for-the-badge" alt="MIT License" />
 </p> -->
 
-## CV-User-Interface
-
 
 ## Objetivo
 
 ## Tecnologías
 
-## Arquitectura
+## Flujo de usuario
 
-## Como usarlo 
+## Arquitectura base
+
+## Instalación de dependencias
+
+## Equipo
